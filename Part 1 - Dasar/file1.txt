@@ -6,3 +6,4 @@ Feature B
 Feature C
 Uji Coba Stash
 Uji Coba Rebase
+Belajar Squash file1.txt
